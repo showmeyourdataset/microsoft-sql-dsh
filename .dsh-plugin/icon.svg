@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="Local Microsoft SQL skills">
+  <path d="M9 10 V26 A9 3.5 0 0 0 27 26 V10" fill="none" stroke="#CC292B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M9 18 A9 3.5 0 0 0 27 18" fill="none" stroke="#6B7280" stroke-width="1.8" stroke-linecap="round"/>
+  <ellipse cx="18" cy="10" rx="9" ry="3.5" fill="#FBE9E9" stroke="#CC292B" stroke-width="2"/>
+</svg>

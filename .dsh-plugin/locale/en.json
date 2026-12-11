@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Local Microsoft SQL skills",
+    "description": "Adds the skills of this microsoft/microsoft-sql checkout to every session in the profile. The local provider reads the four canonical plugins/*/skills roots in place and shortens catalog descriptions to 240 characters; the skill body you load arrives in full. After a manual upstream merge, changed SKILL.md files are picked up without copying or publishing. Turn the bundle off to remove these skills from the catalog."
+  }
+}

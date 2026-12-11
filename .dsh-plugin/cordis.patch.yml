@@ -1,0 +1,19 @@
+# Local DSH bundle: expose the skills of this microsoft/microsoft-sql checkout.
+#
+# The provider scans one level only (<root>/<skill-name>/SKILL.md), so every
+# canonical plugins/<plugin>/skills directory is listed as its own root.
+# Roots are relative to this package directory; the provider resolves them
+# against its real path, so the checkout can move without editing this file.
+# After merging upstream, run scripts/sync-upstream.ps1 to check this list.
+- insert:
+    - id: microsoft-sql-skills
+      name: 'local-microsoft-sql-skills'
+      config:
+        providerName: microsoft-sql
+        maxDescriptionLength: 240
+        watch: true
+        roots:
+          - '../plugins/microsoft-sql/skills'
+          - '../plugins/microsoft-sql-admin/skills'
+          - '../plugins/microsoft-sql-migration/skills'
+          - '../plugins/microsoft-sql-fdh/skills'
